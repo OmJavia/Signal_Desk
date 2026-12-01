@@ -1,0 +1,7 @@
+.next
+.data
+drizzle/meta
+pnpm-lock.yaml
+playwright-report
+test-results
+components/ui

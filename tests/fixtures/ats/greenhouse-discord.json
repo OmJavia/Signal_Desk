@@ -1,0 +1,258 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8761356002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6504683002,
+      "location": {
+        "name": "San Francisco Bay Area or Remote (U.S.)"
+      },
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8761356002,
+      "updated_at": "2026-11-16T20:44:31-05:00",
+      "requisition_id": "R-107392",
+      "title": "Engineering Manager, Machine Learning - Safety",
+      "company_name": "Discord",
+      "first_published": "2026-11-16T20:44:31-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there\u2019s one thing that nearly everyone does: &lt;strong&gt;play video games.&lt;/strong&gt; Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Discord&#39;s Safety ML team builds the machine learning systems that protect 200M+ users. The team&#39;s mission is to make Discord a place where people can build genuine friendships without exposure to harm, at a scale where manual review alone can never keep up.&lt;/p&gt;\n&lt;p&gt;We&#39;re looking for a highly technical, hands-on, and mission-driven Engineering Manager to lead our Safety ML team. As the manager responsible for Safety ML, you will own the detection systems that sit between attackers and our users; real-time and batch models for content understanding, account integrity, and platform abuse.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You&#39;ll Be Doing&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Build and lead an exceptional team of highly-engaged ML engineers by hiring, coaching, and instilling a sense of ownership and impact.&lt;/li&gt;\n&lt;li&gt;Drive the technical vision and roadmap for Safety ML by collaborating with your team and partners across Trust &amp;amp; Safety, Product, Polic",
+      "departments": [
+        {
+          "id": 4107920002,
+          "name": "Developers",
+          "child_ids": [],
+          "parent_id": 4094266002
+        }
+      ],
+      "offices": [
+        {
+          "id": 4000383002,
+          "name": "San Francisco, CA",
+          "location": "San Francisco, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8761356002/ai_opt_out"
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8847080002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6541926002,
+      "location": {
+        "name": "San Francisco Bay Area"
+      },
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8847080002,
+      "updated_at": "2026-11-09T09:48:09-05:00",
+      "requisition_id": "R-107439",
+      "title": "Group Product Manager, Data/ML",
+      "company_name": "Discord",
+      "first_published": "2026-10-23T16:58:26-04:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there\u2019s one thing that nearly everyone does: &lt;strong&gt;play video games.&lt;/strong&gt; Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;As Group Product Manager for Data/ML, you&#39;ll drive the vision, strategy, and roadmap for Discord&#39;s Machine Learning Platform and its applications, particularly to Advertising, while also championing how the broader company uses data to make product decisions. This is a horizontal role reporting to the VP of Product, Business that touches nearly every product team at Discord, as well as core technical teams, so you&#39;ll need to be comfortable driving alignment across stakeholders whose goals are sometimes in tension.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you&#39;ll be doing&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Guide the product philosophy, vision, and roadmap for Discord&#39;s ML Platform and its key use cases (Personalization, Notifications, Safety, Advertising, Recommendations).&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Own performance against key data and ML business metrics, and proactively report progress to stakeholders across the company.&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Collaborate deeply wi",
+      "departments": [
+        {
+          "id": 4074056002,
+          "name": "Product Management",
+          "child_ids": [],
+          "parent_id": 4094267002
+        }
+      ],
+      "offices": [
+        {
+          "id": 4000383002,
+          "name": "San Francisco, CA",
+          "location": "San Francisco, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8847080002/ai_opt_out"
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6585097002,
+      "location": {
+        "name": "Los Angeles Metropolitan Area or New York City Metropolitan Area"
+      },
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8945798002,
+      "updated_at": "2026-11-19T21:12:00-05:00",
+      "requisition_id": "R-107498",
+      "title": "Account Executive, Media & Entertainment",
+      "company_name": "Discord",
+      "first_published": "2026-11-19T21:12:00-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there\u2019s one thing that nearly everyone does: &lt;strong&gt;play video games.&lt;/strong&gt; Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We are seeking an experienced Account Executive to join our Media &amp;amp; Entertainment vertical within Discord&#39;s Advertising Solutions (Quests) organization. This role is perfect for someone passionate about the entertainment industry and eager to help entertainment marketers leverage innovative products to engage a highly coveted audience.&lt;/p&gt;\n&lt;p&gt;This is a global role where you will work in a dynamic environment to build and grow a fast-expanding business line at Discord. You will harness your prior experience in advertising/media/marketing spaces and bring a combination of strategic business thinking, industry relationships, product insights, and an ability to build a significant, recurring book of business with clients.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You&#39;ll Be Doing&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Identify and address clients&#39; marketing needs&lt;/strong&gt;&lt;/li&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop tailored solutions and proposals that delive",
+      "departments": [
+        {
+          "id": 4099568002,
+          "name": "Advertising Solutions",
+          "child_ids": [],
+          "parent_id": 4109059002
+        }
+      ],
+      "offices": [
+        {
+          "id": 4105189002,
+          "name": "Los Angeles, CA",
+          "location": "Los Angeles, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        },
+        {
+          "id": 4105187002,
+          "name": "New York, NY",
+          "location": "New York, New York, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8945798002/ai_opt_out"
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/discord/jobs/8927168002",
+      "data_compliance": [
+        {
+          "type": "gdpr",
+          "requires_consent": false,
+          "requires_processing_consent": false,
+          "requires_retention_consent": false,
+          "retention_period": null,
+          "demographic_data_consent_applies": true
+        }
+      ],
+      "education": "education_optional",
+      "internal_job_id": 6577170002,
+      "location": {
+        "name": "San Francisco Bay Area, Los Angeles"
+      },
+      "metadata": [
+        {
+          "id": 4105571002,
+          "name": "Featured on Website",
+          "value": [],
+          "value_type": "multi_select"
+        },
+        {
+          "id": 96196709002,
+          "name": "Careers Site Department",
+          "value": null,
+          "value_type": "single_select"
+        }
+      ],
+      "id": 8927168002,
+      "updated_at": "2026-11-17T20:02:06-05:00",
+      "requisition_id": "R-107471",
+      "title": "Account Executive, Mobile Gaming & Apps",
+      "company_name": "Discord",
+      "first_published": "2026-11-13T15:33:44-05:00",
+      "language": "en",
+      "application_deadline": null,
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there\u2019s one thing that nearly everyone does: &lt;strong&gt;play video games.&lt;/strong&gt; Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We&#39;re looking for an experienced Account Executive to join our Advertising Solutions (Quests) team to grow our mobile gaming advertising business. This is a strategic individual contributor role for a performance-minded seller who knows how performance marketers buy: you speak fluently about MMP integrations, CPI and ROAS goals, and how user acquisition teams evaluate a new channel.&lt;/p&gt;\n&lt;p&gt;You&#39;ll prospect and close new partners, work with growth teams to plan and optimize campaigns, and bring what you learn back to our Product teams to shape how Discord serves performance advertisers.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What You&#39;ll Be Doing&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive new revenue: Own a $[XX]M+ annual revenue target across mobile gaming advertisers, from prospecting through negotiation and close.&lt;/li&gt;\n&lt;li&gt;Sell performance: Build proposals around advertiser goals like CPI, ROAS, and retention, and help clients set up and read results through their m",
+      "departments": [
+        {
+          "id": 4099568002,
+          "name": "Advertising Solutions",
+          "child_ids": [],
+          "parent_id": 4109059002
+        }
+      ],
+      "offices": [
+        {
+          "id": 4000383002,
+          "name": "San Francisco, CA",
+          "location": "San Francisco, California, United States",
+          "child_ids": [],
+          "parent_id": null
+        }
+      ],
+      "ai_disclaimer": null,
+      "include_ai_disclaimer": false,
+      "ai_opt_out_request_url": "http://app2.greenhouse.io/ai_opt_out_request/job_post/8927168002/ai_opt_out"
+    }
+  ],
+  "meta": {
+    "total": 4
+  }
+}

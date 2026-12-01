@@ -1,0 +1,330 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * SignalDesk design system: strict monochrome (spec §12).
+ * Only black and white exist. Every grey is one of them mixed at a fixed percentage.
+ * Status is shown with fill/outline, weight, icon and label, never hue.
+ * tests/unit/monochrome.test.ts fails the build if any other colour appears.
+ */
+
+/* Drop Tailwind's built-in palette so no hued utility (bg-red-500 …) can compile. */
+@theme {
+  --color-*: initial;
+  --color-black: oklch(0 0 0);
+  --color-white: oklch(1 0 0);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Strict monochrome neutral palette mapped over ink/paper */
+  --color-neutral-50: color-mix(in oklch, var(--ink) 2%, var(--paper));
+  --color-neutral-100: color-mix(in oklch, var(--ink) 5%, var(--paper));
+  --color-neutral-200: color-mix(in oklch, var(--ink) 12%, var(--paper));
+  --color-neutral-300: color-mix(in oklch, var(--ink) 25%, var(--paper));
+  --color-neutral-400: color-mix(in oklch, var(--ink) 45%, var(--paper));
+  --color-neutral-500: color-mix(in oklch, var(--ink) 55%, var(--paper));
+  --color-neutral-600: color-mix(in oklch, var(--ink) 65%, var(--paper));
+  --color-neutral-700: color-mix(in oklch, var(--ink) 75%, var(--paper));
+  --color-neutral-800: color-mix(in oklch, var(--ink) 85%, var(--paper));
+  --color-neutral-900: color-mix(in oklch, var(--ink) 92%, var(--paper));
+  --color-neutral-950: color-mix(in oklch, var(--ink) 96%, var(--paper));
+
+  /* Type scale: 12 / 13 / 14 (body) / 16 / 20 / 28 px. */
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-ui: 0.8125rem;
+  --text-ui--line-height: 1.125rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.75rem;
+  --text-xl--line-height: 2.25rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-heading: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --ink: oklch(0 0 0);
+  --paper: oklch(1 0 0);
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper);
+  --card-foreground: var(--ink);
+  --popover: var(--paper);
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: var(--paper);
+  --secondary: color-mix(in oklch, var(--ink) 5%, var(--paper));
+  --secondary-foreground: var(--ink);
+  --muted: color-mix(in oklch, var(--ink) 4%, var(--paper));
+  --muted-foreground: color-mix(in oklch, var(--ink) 55%, var(--paper));
+  --accent: color-mix(in oklch, var(--ink) 6%, var(--paper));
+  --accent-foreground: var(--ink);
+  --destructive: var(--ink);
+  --border: color-mix(in oklch, var(--ink) 12%, var(--paper));
+  --input: color-mix(in oklch, var(--ink) 14%, var(--paper));
+  --ring: var(--ink);
+  --chart-1: var(--ink);
+  --chart-2: color-mix(in oklch, var(--ink) 65%, var(--paper));
+  --chart-3: color-mix(in oklch, var(--ink) 40%, var(--paper));
+  --chart-4: color-mix(in oklch, var(--ink) 25%, var(--paper));
+  --chart-5: color-mix(in oklch, var(--ink) 12%, var(--paper));
+  --radius: 0.5rem;
+
+  --sidebar: color-mix(in oklch, var(--ink) 2%, var(--paper));
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--ink);
+  --sidebar-primary-foreground: var(--paper);
+  --sidebar-accent: color-mix(in oklch, var(--ink) 6%, var(--paper));
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: color-mix(in oklch, var(--ink) 12%, var(--paper));
+  --sidebar-ring: var(--ink);
+
+  /* The one shadow, for popovers and dialogs only. */
+  --shadow-overlay: 0 8px 24px -8px color-mix(in oklch, var(--ink) 18%, transparent);
+}
+
+.dark {
+  --background: var(--ink);
+  --foreground: var(--paper);
+  --card: var(--ink);
+  --card-foreground: var(--paper);
+  --popover: color-mix(in oklch, var(--paper) 4%, var(--ink));
+  --popover-foreground: var(--paper);
+  --primary: var(--paper);
+  --primary-foreground: var(--ink);
+  --secondary: color-mix(in oklch, var(--paper) 8%, var(--ink));
+  --secondary-foreground: var(--paper);
+  --muted: color-mix(in oklch, var(--paper) 6%, var(--ink));
+  --muted-foreground: color-mix(in oklch, var(--paper) 58%, var(--ink));
+  --accent: color-mix(in oklch, var(--paper) 10%, var(--ink));
+  --accent-foreground: var(--paper);
+  --destructive: var(--paper);
+  --border: color-mix(in oklch, var(--paper) 14%, var(--ink));
+  --input: color-mix(in oklch, var(--paper) 16%, var(--ink));
+  --ring: var(--paper);
+  --chart-1: var(--paper);
+  --chart-2: color-mix(in oklch, var(--paper) 65%, var(--ink));
+  --chart-3: color-mix(in oklch, var(--paper) 40%, var(--ink));
+  --chart-4: color-mix(in oklch, var(--paper) 25%, var(--ink));
+  --chart-5: color-mix(in oklch, var(--paper) 12%, var(--ink));
+
+  --sidebar: color-mix(in oklch, var(--paper) 3%, var(--ink));
+  --sidebar-foreground: var(--paper);
+  --sidebar-primary: var(--paper);
+  --sidebar-primary-foreground: var(--ink);
+  --sidebar-accent: color-mix(in oklch, var(--paper) 10%, var(--ink));
+  --sidebar-accent-foreground: var(--paper);
+  --sidebar-border: color-mix(in oklch, var(--paper) 14%, var(--ink));
+  --sidebar-ring: var(--paper);
+
+  --shadow-overlay: 0 8px 24px -8px color-mix(in oklch, var(--ink) 60%, transparent);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground text-sm antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  /* 2px focus ring for links and custom focusables; shadcn controls bring their own ring. */
+  a:focus-visible,
+  [tabindex]:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--foreground);
+    color: var(--background);
+  }
+}
+
+@layer utilities {
+  /* Numbers, IDs and timestamps: Geist Mono with tabular figures. */
+  .num {
+    font-family: var(--font-geist-mono), ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum";
+  }
+  .shadow-overlay {
+    box-shadow: var(--shadow-overlay);
+  }
+
+  /* Smooth glass panel and frosted header */
+  .glass-panel {
+    background-color: color-mix(in oklch, var(--card) 85%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+  }
+  .glass-header {
+    background-color: color-mix(in oklch, var(--background) 80%, transparent);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+}
+
+/* Chroma Text & Shimmer Sweep Transitions (Strict Monochrome B&W) */
+.chroma-text,
+.chroma-text--pro,
+.chroma-text-animate,
+.chroma-text-animate-repeat,
+.chroma-text-loading,
+.chroma-text-out,
+.chroma-text-out-animate,
+.pro-chroma-heading {
+  font: inherit;
+  z-index: 1;
+  color: inherit;
+  -webkit-text-fill-color: currentColor;
+  background: transparent;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline;
+  position: relative;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  letter-spacing: inherit !important;
+  text-transform: inherit !important;
+  -webkit-text-decoration: inherit !important;
+  text-decoration: inherit !important;
+}
+
+.chroma-text-animate-parent:focus .chroma-text-out-animate,
+.chroma-text-animate-parent:hover .chroma-text-out-animate,
+.chroma-text-out-animate:focus,
+.chroma-text-out-animate:hover {
+  will-change: background-position;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    currentColor 0% 15%,
+    color-mix(in oklch, currentColor 20%, transparent) 35%,
+    currentColor 50%,
+    color-mix(in oklch, currentColor 20%, transparent) 65%,
+    currentColor 85% 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: chroma-sweep-repeat 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.chroma-text-animate-parent:hover .tabler-icon-arrow-right,
+.chroma-text-animate-parent:hover .arrow-icon,
+.chroma-text-animate-parent:hover [data-icon="arrow"] {
+  transform: translateX(4px);
+}
+
+@keyframes chroma-sweep-repeat {
+  0% {
+    background-position: 100% 0;
+  }
+  50% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chroma-text-out-animate {
+    animation: none;
+  }
+}
+
+/* Skeleton: slow, subtle opacity pulse (the only looping animation allowed). */
+@keyframes sd-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+.sd-skeleton {
+  animation: sd-pulse 2s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sd-skeleton {
+    animation: none;
+  }
+}
+
+@keyframes sd-progress {
+  0% {
+    transform: scaleX(0);
+  }
+  60% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
